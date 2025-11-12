@@ -1,0 +1,175 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Todo API",
+  "dateExport": "2025-11-11T00:00:00.000Z",
+  "version": "1.1",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "1",
+      "colId": "1",
+      "name": "GET All Todos (Should be empty)",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "url": "http://127.0.0.1:8000/api/todos",
+      "tests": []
+    },
+    {
+      "_id": "2",
+      "colId": "1",
+      "name": "POST Create Todo",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"title\": \"Belajar Laravel\"\n}"
+      },
+      "url": "http://127.0.0.1:8000/api/todos",
+      "tests": []
+    },
+    {
+      "_id": "3",
+      "colId": "1",
+      "name": "GET Todo by ID (ID: 1)",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "url": "http://127.0.0.1:8000/api/todos/1",
+      "tests": []
+    },
+    {
+      "_id": "4",
+      "colId": "1",
+      "name": "PATCH Update Todo (Set completed: true)",
+      "method": "PATCH",
+      "sortNum": 40000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"completed\": true\n}"
+      },
+      "url": "http://127.0.0.1:8000/api/todos/1",
+      "tests": []
+    },
+    {
+      "_id": "5",
+      "colId": "1",
+      "name": "DELETE Todo (ID: 1)",
+      "method": "DELETE",
+      "sortNum": 50000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "url": "http://127.0.0.1:8000/api/todos/1",
+      "tests": []
+    },
+    {
+      "_id": "6",
+      "colId": "1",
+      "name": "GET All Students (Should be empty)",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "url": "http://127.0.0.1:8000/api/students",
+      "tests": []
+    },
+    {
+      "_id": "7",
+      "colId": "1",
+      "name": "POST Create Student",
+      "method": "POST",
+      "sortNum": 70000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nim\": \"20230001\",\n  \"nama_lengkap\": \"Budi Test\",\n  \"email\": \"budi.test@example.com\",\n  \"no_hp\": \"081234567890\",\n  \"jurusan\": \"TI\",\n  \"semester\": \"3\",\n  \"ipk\": 3.25,\n  \"status\": \"aktif\"\n}"
+      },
+      "url": "http://127.0.0.1:8000/api/students",
+      "tests": []
+    },
+    {
+      "_id": "8",
+      "colId": "1",
+      "name": "GET Student by ID ({{studentId}})",
+      "method": "GET",
+      "sortNum": 80000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "url": "http://127.0.0.1:8000/api/students/{{studentId}}",
+      "tests": []
+    },
+    {
+      "_id": "9",
+      "colId": "1",
+      "name": "PATCH Update Student (set status=lulus)",
+      "method": "PATCH",
+      "sortNum": 90000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"status\": \"lulus\"\n}"
+      },
+      "url": "http://127.0.0.1:8000/api/students/{{studentId}}",
+      "tests": []
+    },
+    {
+      "_id": "10",
+      "colId": "1",
+      "name": "DELETE Student ({{studentId}})",
+      "method": "DELETE",
+      "sortNum": 100000,
+      "created": "2025-11-11T00:00:00.000Z",
+      "modified": "2025-11-11T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "url": "http://127.0.0.1:8000/api/students/{{studentId}}",
+      "tests": []
+    }
+  ]
+}
